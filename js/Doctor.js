@@ -5,4 +5,14 @@ export class Doctor extends Person{
         super(name, age, cpf);
         this.specialty = specialty;
     }
+
+    scheduleAppointment(patient, date){
+        return new Promise((resolve ) => {
+            setTimeout(
+                () => resolve(
+                    `appointment scheduled with ${this.name} for ${patient.name} in ${date}`
+                ), 
+                1000)
+        })
+    }
 }
