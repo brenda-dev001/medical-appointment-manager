@@ -1,0 +1,5 @@
+[
+    {"name": "doctor1", "age": 30, "cpf": "256.758.659-89", "specialty": "cardiologist"},
+    {"name": "doctor2", "age": 40, "cpf": "656.989.787-20", "specialty": "orthopedics"},
+    {"name": "doctor3", "age": 35, "cpf": "565.747.101-08", "specialty": "general practitioner"}
+]
